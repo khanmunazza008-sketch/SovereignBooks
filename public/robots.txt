@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /books
+Disallow: /members
+Disallow: /issues
+Disallow: /returns
+Disallow: /fines
+Disallow: /reports
+Disallow: /settings
+Disallow: /profile
+Disallow: /api/
+
+Sitemap: /sitemap.xml

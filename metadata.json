@@ -1,0 +1,6 @@
+{
+  "name": "Bayside Civic Library",
+  "description": "Complete library management system for cataloguing books, managing members, issuing and returning loans, calculating late fines, and printing inventory reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

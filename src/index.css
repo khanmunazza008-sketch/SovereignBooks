@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F5F8FE;
+  --bg-surface: #FFFFFF;
+  --bg-blue-soft: #DCEBFA;
+  --bg-blue-tint: #EEF5FD;
+  --bg-pink-soft: #FCE4EC;
+  --bg-pink-tint: #FDF2F6;
+  --border-subtle: #D2E0F2;
+  --border-pink: #F2C2D4;
+  --border-gold: #DFC78F;
+  --accent-gold: #B68D3B;
+  --text-primary: #162040;
+  --text-secondary: #48587B;
+  --accent-blue: #4678D8;
+  --accent-blue-cta: #1E3A8A;
+  --accent-blue-cta-hover: #172E6E;
+  --accent-pink: #C94D7C;
+  --accent-pink-text: #831843;
+  --focus-ring: #1E3A8A;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  .font-royal-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--text-primary);
+    letter-spacing: -0.015em;
+  }
+
+  h3,
+  h4 {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    font-size: clamp(1.625rem, 2.5vw, 2.25rem);
+    line-height: 1.18;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  h2 {
+    font-size: clamp(1.25rem, 1.8vw, 1.625rem);
+    line-height: 1.25;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.royal-frame {
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 1px 0 0 rgba(223, 199, 143, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-surface {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    border-bottom: 1px solid #CBD5E1 !important;
+    color: #000000 !important;
+  }
+}
